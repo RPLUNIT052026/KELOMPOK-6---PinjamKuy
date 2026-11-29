@@ -1,7 +1,0 @@
-# Kredensial lokal, jangan di-commit
-config.local.php
-.env
-
-# Log dan berkas sementara
-*.log
-*.sqlite
