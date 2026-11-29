@@ -1,0 +1,8 @@
+# Jangan tampilkan isi folder
+Options -Indexes
+
+# Berkas internal tidak boleh dibuka langsung dari browser.
+# Semua akses API lewat index.php.
+<FilesMatch "^(config|api|seed)\.php$|^config\.local\.php$">
+    Require all denied
+</FilesMatch>
